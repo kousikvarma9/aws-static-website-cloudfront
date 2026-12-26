@@ -70,7 +70,7 @@ flowchart LR
 ---
 
 ## Security Controls
-
+ 
 - S3 Block Public Access enabled; no public bucket endpoint
 - Access to S3 restricted to CloudFront through OAC
 - HTTPS enforced with an ACM-issued certificate
